@@ -19,6 +19,7 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 25px 60px;
+    margin-right: 50px;
 }
 
 .logo {
@@ -28,15 +29,20 @@ body {
 
 /* nav links */
 nav a {
-    color: var(--muted);
+    color: lightgrey;
     text-decoration: none;
     margin-left: 25px;
-    font-size: 15px;
+    padding-left: 5px;
+    font-size: 20px;
 }
 
 nav a:hover,
 nav a.active {
     color: var(--blue);
+}
+
+.nav-sec {
+    margin-right: 100px;
 }
 
 /* ---------- HERO SECTION ---------- */
@@ -45,12 +51,14 @@ nav a.active {
     justify-content: space-between;
     align-items: center;
     padding: 60px;
-    gap: 40px;
     margin-left: 200px;
+    height: 480px;
 }
 
 .hero-text {
-    max-width: 700px;
+    padding: 20px;
+    max-width: 1000px;
+    min-width: 600px;
 }
 
 .hero-text h1 {
@@ -100,7 +108,138 @@ nav a.active {
     width: 350px;
     border-radius: 60%;
     object-fit: cover;
-    filter: brightness(0.82);
-    object-fit: cover;
     margin-right: 300px;
+    opacity: 0.9;
+    height: 400px;
+    margin-left: 200px;
 }
+
+.skills-icons {
+    display: flex;
+    position: relative;
+    top: 260px;
+    right: 595px;
+}
+
+.social-icons {
+    font-size: 45px; 
+    display: flex;
+    gap: 40px; /* space between icons */
+    position: relative; /* optional if you want absolute positioning inside */
+    margin-top: 20px;
+    top: 230px; 
+    right: 92%;
+    z-index: 1;
+}
+
+.social-icons i {
+    position: static; /* remove absolute */
+    display: inline-block; /* normal inline flex */
+}
+
+/* Brand colors */
+.social-icons i.fa-linkedin { color: #0A66C2; }
+.social-icons i.fa-twitter { color: #1DA1F2; }
+.social-icons i.fa-facebook { color: #1877F2; }
+
+/* Hover effect */
+.social-icons i:hover {
+    transform: scale(1.2);
+    opacity: 0.8;
+}
+
+/* my projects */
+
+.work {
+    padding: 80px 60px;
+    background: #0f172a; /* keep your dark theme */
+    background: #1a2236; 
+    text-align: center;
+}
+
+.work h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: var(--blue);
+}
+
+.work-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 100px; 
+}
+
+.work-card {
+    background: #1e293b;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+    max-width: 300px;
+}
+
+.work-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.work-card .work-content {
+    padding: 20px;
+}
+
+.work-card .work-content h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: var(--text);
+}
+
+.work-card .work-content p {
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.work-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+
+/* footer */
+
+.footer {
+    background: #0f172a;; /* slightly lighter dark */
+    color: var(--muted);
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-links {
+    margin-bottom: 15px;
+}
+
+.footer-links a {
+    color: var(--muted);
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--blue);
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+
