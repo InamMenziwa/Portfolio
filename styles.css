@@ -1,0 +1,106 @@
+/* ---------- COLORS & BASE ---------- */
+:root {
+    --bg: #0f172a;
+    --text: #ffffff;
+    --muted: #9ca3af;
+    --blue: #38bdf8;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* nav links */
+nav a {
+    color: var(--muted);
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--blue);
+}
+
+/* ---------- HERO SECTION ---------- */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+    gap: 40px;
+    margin-left: 200px;
+}
+
+.hero-text {
+    max-width: 700px;
+}
+
+.hero-text h1 {
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.hero-text h1 span {
+    color: var(--blue);
+}
+
+.role {
+    font-size: 22px;
+    color: var(--blue);
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    color: var(--muted);
+    line-height: 1.6;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+/* ---------- BUTTONS ---------- */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.primary {
+    background: var(--blue);
+    color: #000;
+}
+
+.outline {
+    border: 2px solid var(--blue);
+    color: var(--blue);
+}
+
+/* ---------- HERO IMAGE ---------- */
+.hero-image img {
+    width: 350px;
+    border-radius: 60%;
+    object-fit: cover;
+    filter: brightness(0.82);
+    object-fit: cover;
+    margin-right: 300px;
+}
