@@ -44,3 +44,171 @@ nav a.active {
 .nav-sec {
     margin-right: 100px;
 }
+
+/* ---------- ABOUT SECTION ---------- */
+.about-section {
+    padding:  60px;
+    background: #0f172a; /* same dark theme */
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+}
+
+.about-container {
+    max-width: 800px;
+    text-align: left;
+    margin-right: 20px;
+}
+
+.about-section h1 {
+    font-size: 42px;
+    color: var(--blue);
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+.picture {
+    display: flex;
+    margin-top: 0px;
+}
+
+.section-divider {
+    width: 90%;
+    height: 2px;
+    background: var(--blue); /* your neon blue */
+    margin: 60px auto;
+    box-shadow: 0 0 12px var(--blue), 0 0 20px var(--blue);
+    border-radius: 4px;
+}
+
+/* skills section */
+
+.skills-section {
+    width: 80%;
+    margin: 60px auto;
+    text-align: left;
+}
+
+.skills-section h2 {
+    text-align: center;
+    color: var(--blue);
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
+.skill {
+    margin-bottom: 25px;
+}
+
+.skill p {
+    margin: 0 0 8px 0;
+    color: var(--text);
+    font-size: 18px;
+}
+
+.skill-bar {
+    width: 100%;
+    height: 12px;
+    background: #1e293b;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.skill-fill {
+    height: 100%;
+    border-radius: 8px;
+    width: 0;
+    animation: fillBar 3s forwards;
+    box-shadow: 0 0 10px currentColor;
+}
+
+/* Customize skill colors + widths */
+.python  { background: #00eaff; --target-width: 97%; }
+.csharp  { background: #9b59b6; --target-width: 80%; }
+.html    { background: #e34c26; --target-width: 90%; }
+.css     { background: #264de4; --target-width: 90%; }
+.js      { background: #f7df1e; --target-width: 70%; }
+.sql     { background: #4db8ff; --target-width: 85%; }
+.aspnet  { background: #6ec1e4; --target-width: 70%; }
+
+/* Animation */
+@keyframes fillBar {
+    from { width: 0; }
+    to   { width: var(--target-width); }
+}
+
+.skills-icons {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    margin-top: 40px;
+    font-size: 40px;
+}
+
+
+.download-cv {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.download-cv a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--blue);
+    color: #000;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+    box-shadow: 0 0 15px var(--blue);
+}
+
+.download-cv a i {
+    font-size: 22px;
+}
+
+.download-cv a:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px var(--blue), 0 0 40px var(--blue);
+}
+
+.footer {
+    background: #0f172a;; /* slightly lighter dark */
+    color: var(--muted);
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-links {
+    margin-bottom: 15px;
+}
+
+.footer-links a {
+    color: var(--muted);
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--blue);
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+}
